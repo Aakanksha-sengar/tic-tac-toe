@@ -8,7 +8,7 @@ A simple browser-based Tic Tac Toe game built using **HTML, CSS, and JavaScript*
 - Responsive clicks and game reset
 
 ## 🚀 Live Demo
-https://aakanksha-sengar.github.io/tic-tac-toe/
+https://amazon-frontend-clone-k81x.vercel.app/
 
 ## 🛠 Tech Stack
 - HTML
